@@ -1,0 +1,54 @@
+﻿# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local IDE configuration
+.vscode/
+
+# Backups and generated benchmark data
+backups/
+benchmarks/
+
+# Voice models and audio recordings
+voices/
+*.wav
+*.mp3
+*.onnx
+*.onnx.json
+
+# Executable binaries
+*.exe
+
+# Historical notebooks
+*.ipynb
+!/20261217_smarthome_llm_speech_v059.ipynb
+
+# Generated diagnostics and evaluation results
+jarvis_conversation_diagnostics_*.json
+jarvis_answer_quality_*.json
+jarvis_pragmatic_*.json
+jarvis_quality_*.json
+jarvis_reasoning_*.json
+
+# Temporary development files
+/_*.py
+/_*.txt
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Historical documentation
+/JARVIS_V041_NOTES.md

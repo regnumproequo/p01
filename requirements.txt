@@ -1,0 +1,4 @@
+# Search dependency for the existing Jarvis notebook environment.
+# Other model/audio dependencies are already managed in the existing .venv;
+# this is not a complete environment rebuild specification.
+ddgs==9.16.1
